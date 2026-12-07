@@ -2893,8 +2893,7 @@ textarea.w-input, textarea.w-select {
   margin-top: 3.7vw;
   margin-bottom: 0;
   margin-left: 2.8vw;
-  padding-top: .56vw;
-  padding-left: 0;
+  padding: .56vw 1vw !important;
   position: absolute;
   top: 27.2vw;
   bottom: auto;
