@@ -648,8 +648,8 @@
     width: auto;
     min-width: 0;
     height: auto;
-    font-size: 4vw;
-    line-height: 4vw;
+    font-size: 5vw;
+    line-height: 5vw;
   }
 
   .bold-text-3 {
@@ -751,8 +751,8 @@
     margin-top: -9px;
     margin-right: -11px;
     padding-top: 0;
-    font-size: 8vw;
-    line-height: 8vw;
+    font-size: 7vw;
+    line-height: 7vw;
   }
 
   .bold-text-3, .bold-text-4, .bold-text-5, .bold-text-6 {
