@@ -803,18 +803,10 @@
   }
 
  .link-block {
-    width: 45px;
-    height: 45px;
-    min-width: 45px;
-    min-height: 45px;
-    margin: 0;
-    padding-left: 0;
-    position: static;
-    background-size: contain;
-    background-position: center;
-    background-repeat: no-repeat;
-  }
-
+    min-width: 2rem;
+    min-height: 2rem;
+    margin: .625rem -5.51rem 0 0;
+   
   .section {
     height: 64.9vw;
   }
