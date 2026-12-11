@@ -803,8 +803,10 @@
   }
 
   .link-block {
-    min-width: .9rem;
-    min-height: .9rem;
+    width: 28px;
+    height: 28px;
+    min-width: 28px;
+    min-height: 28px;
     margin: .625rem -5.51rem 0 0;
     padding-left: 0;
     position: relative;
@@ -952,8 +954,8 @@
 
   .icon.b {
   top: 2px;
-  font-size: 30px; /* change to whatever size you want */
-  line-height: 30px;
+  font-size: 28px; /* change to whatever size you want */
+  line-height: 28px;
 }
 
   .image-5 {
