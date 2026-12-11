@@ -803,10 +803,10 @@
   }
 
   .link-block {
-    width: 28px;
-    height: 28px;
-    min-width: 28px;
-    min-height: 28px;
+    width: 18px;
+    height: 18px;
+    min-width: 18px;
+    min-height: 18px;
     margin: .625rem -5.51rem 0 0;
     padding-left: 0;
     position: relative;
