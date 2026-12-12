@@ -748,7 +748,7 @@
   .icon.b {
     min-width: auto;
     min-height: auto;
-    margin-top: -7px;
+    margin-top: -11px;
     margin-right: -11px;
     padding-top: 0;
     font-size: 5vw;
@@ -807,7 +807,7 @@
     height: 18px;
     min-width: 18px;
     min-height: 18px;
-    margin: .625rem -5.81rem 0 0;
+    margin: .625rem -5.813rem 0 0;
     padding-left: 0;
     position: relative;
     bottom: -.25rem;
