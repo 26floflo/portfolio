@@ -4834,18 +4834,3 @@ textarea.w-input, textarea.w-select {
 .link-block-2:hover .image-social {
   transform: scale(1.08);
 }
-/* Minimal Firefox safety fixes without altering .form or .text-field coordinates */
-.field-label-2,
-.field-label-2.p,
-.text-block-18,
-.text-block-19,
-.text-block-20 {
-  line-height: 1.3;
-}
-
-@media screen and (max-width: 479px) {
-  .image-social {
-    height: auto;
-  }
-}
-
